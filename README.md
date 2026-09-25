@@ -4,7 +4,7 @@
 
 **CS @ Western University | AI, Product, Research**
 
-**→ [jackruttan.com](https://jackruttan.com)**
+**Check out my site → [jackruttan.com](https://jackruttan.com)**
 
 ### Right now
 - AI Systems Engineer at Lifemark Health Group
@@ -13,5 +13,6 @@
 - AI Engineer at Unity Health building agents for mental health diagnosis
 - Published ML research on low resource NLP @ NAACL '25
 ### Wins
-- 2x at Hack the North with **[Optimate](https://github.com/jruttan1/Optimate)**
-- 2x at McHacks with **[Doppels](https://github.com/jruttan1/Doppel)**
+- 2x at Hack the North '26 with **[Whim](https://devpost.com/software/idk-man-794g6v)**
+- 2x at McHacks '26 with **[Doppels](https://github.com/jruttan1/Doppel)**
+- 2x at Hack the North '25 with **[Optimate](https://github.com/jruttan1/Optimate)**
