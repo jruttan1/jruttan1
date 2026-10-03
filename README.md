@@ -12,7 +12,7 @@
 - PM @ Western AI
 
 ### Previously
-- Building QA Agents at **[Primate.sh](https://primate.sh)**
+- Built **[Primate.sh](https://primate.sh)** - frontend QA agents for AI generated code 
 - AI Engineer at Unity Health building agents for mental health diagnosis
 - Published ML research on low resource NLP @ NAACL '25
 ### Wins
