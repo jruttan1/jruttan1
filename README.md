@@ -8,8 +8,11 @@
 
 ### Right now
 - AI Systems Engineer at Lifemark Health Group
-- Building QA Agents at **[Primate.sh](https://primate.sh)**
+- PM @ Tech for Social Impact
+- PM @ Western AI
+
 ### Previously
+- Building QA Agents at **[Primate.sh](https://primate.sh)**
 - AI Engineer at Unity Health building agents for mental health diagnosis
 - Published ML research on low resource NLP @ NAACL '25
 ### Wins
