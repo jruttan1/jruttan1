@@ -1,21 +1,21 @@
 # Jack Ruttan
 
-[X](https://x.com/jruttan0) - [LinkedIn](https://www.linkedin.com/in/jack-ruttan/) - [Google Scholar](https://scholar.google.com/citations?user=ItZcN84AAAAJ&hl=en&authuser=1)
+[jackruttan.com](https://jackruttan.com) - [X](https://x.com/jruttan0) - [LinkedIn](https://www.linkedin.com/in/jack-ruttan/) - [Google Scholar](https://scholar.google.com/citations?user=ItZcN84AAAAJ&hl=en)
 
-**CS @ Western University | AI, Product, Research**
-
-**Check out my site → [jackruttan.com](https://jackruttan.com)**
+CS @ Western University
 
 ### Right now
-- AI Systems Engineer at Lifemark Health Group
+- AI systems at Lifemark Health Group
 - PM @ Tech for Social Impact
 - PM @ Western AI
 
 ### Previously
-- Built **[Primate.sh](https://primate.sh)** - frontend QA agents for AI generated code 
-- AI Engineer at Unity Health building agents for mental health diagnosis
-- Published ML research on low resource NLP @ NAACL '25
+- Built [Primate.sh](https://primate.sh), frontend QA agents for AI generated code
+- Built a psychiatric intake agent at Unity Health
+- Published NLP research on Comanche, an endangered language
+
 ### Wins
-- 2x at Hack the North '26 with **[Whim](https://devpost.com/software/idk-man-794g6v)**
-- 2x at McHacks '26 with **[Doppels](https://github.com/jruttan1/Doppel)**
-- 2x at Hack the North '25 with **[Optimate](https://github.com/jruttan1/Optimate)**
+- [Whim](https://github.com/jruttan1/whim), Hack the North '26
+- [Mars 2040](https://github.com/jruttan1/cnl-mars-2040), Canadian Nuclear Lab x Western '26
+- [Doppels](https://github.com/jruttan1/doppels), McHacks '26
+- [Optimate](https://github.com/jruttan1/Optimate), Hack the North '25
